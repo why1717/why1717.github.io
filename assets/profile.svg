@@ -1,0 +1,28 @@
+<svg width="720" height="920" viewBox="0 0 720 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="920" rx="56" fill="#071120"/>
+  <rect x="56" y="56" width="608" height="808" rx="40" fill="url(#bg)"/>
+  <circle cx="364" cy="332" r="192" fill="url(#halo)"/>
+  <ellipse cx="368" cy="700" rx="208" ry="100" fill="#071120" fill-opacity="0.35"/>
+  <path d="M262 306C262 239.4 313.4 188 380 188H390C456.6 188 508 239.4 508 306V336C508 402.6 456.6 454 390 454H380C313.4 454 262 402.6 262 336V306Z" fill="#F2C7A0"/>
+  <path d="M234 622C234 535.2 304.2 465 391 465H398C484.8 465 555 535.2 555 622V688H234V622Z" fill="#172A4A"/>
+  <path d="M234 653C234 577.4 288.4 523 364 523H398C473.6 523 528 577.4 528 653V705H234V653Z" fill="#203A5A"/>
+  <path d="M277.5 600.5C302.8 562.7 348.8 537 399 537C449.2 537 495.2 562.7 520.5 600.5L548 643H250L277.5 600.5Z" fill="#091425"/>
+  <path d="M317 300C317 248.8 357.8 208 409 208H412C463.2 208 504 248.8 504 300V332C504 383.2 463.2 424 412 424H409C357.8 424 317 383.2 317 332V300Z" fill="#0D172B"/>
+  <path d="M296 335C296 251.8 362.8 185 446 185H455C538.2 185 605 251.8 605 335V355C605 438.2 538.2 505 455 505H446C362.8 505 296 438.2 296 355V335Z" fill="#0E1A30"/>
+  <path d="M256 315C256 242.2 311.2 187 384 187H390C462.8 187 518 242.2 518 315V336C518 408.8 462.8 464 390 464H384C311.2 464 256 408.8 256 336V315Z" fill="#F0C19B"/>
+  <ellipse cx="336" cy="330" rx="19" ry="30" fill="#0F172A"/>
+  <ellipse cx="437" cy="330" rx="19" ry="30" fill="#0F172A"/>
+  <path d="M340 399C351.7 418.3 372 430 395.5 430C419 430 439.3 418.3 451 399" stroke="#C48458" stroke-width="12" stroke-linecap="round"/>
+  <path d="M220 179C250.8 117.4 313.2 84 381 84C459.2 84 524 124.8 556 192" stroke="#7DD3FC" stroke-width="14" stroke-linecap="round"/>
+  <path d="M164 742C209 688.4 276.2 654 350.2 654H397.8C471.8 654 539 688.4 584 742" stroke="#7DD3FC" stroke-width="12" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="112" y1="120" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#243B65"/>
+      <stop offset="1" stop-color="#0C1831"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(364 332) rotate(90) scale(192)">
+      <stop stop-color="#7DD3FC" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

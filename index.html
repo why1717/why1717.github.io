@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A cinematic personal introduction page with multilingual support and vivid motion." />
+    <title>北醫牙醫學系大一學生 | Personal Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+  <body data-theme="dark">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+      <a href="#home" class="brand" aria-label="Back to top">TMU<span>•</span>Smile</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="#about" data-i18n="nav.about">關於我</a>
+        <a href="#highlights" data-i18n="nav.highlights">亮點</a>
+        <a href="#contact" data-i18n="nav.contact">聯絡</a>
+      </nav>
+      <div class="controls">
+        <button class="toggle-btn" id="themeToggle" aria-label="Switch theme">
+          <span class="toggle-icon">☀</span>
+        </button>
+        <button class="toggle-btn lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">北醫牙醫學系大一 · 2026 入學 · 專注學習</p>
+          <h1 data-i18n="hero.name">我是翁心芸，台北醫學大學牙醫學系的大一學生，2026 年正式踏入這條專業道路。</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            喜歡建立扎實的基礎、關注健康知識，也希望在醫學學習的過程中成為更穩定、更有責任感的人。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact" data-i18n="hero.primaryButton">與我聊聊</a>
+            <a class="button secondary" href="#about" data-i18n="hero.secondaryButton">看更多故事</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>2026</strong>
+              <span data-i18n="hero.stat1">正式入學北醫牙醫學系</span>
+            </div>
+            <div>
+              <strong>◎</strong>
+              <span data-i18n="hero.stat2">持續學習與成長的熱情</span>
+            </div>
+            <div>
+              <strong>▣</strong>
+              <span data-i18n="hero.stat3">專業與責任感</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-shell">
+            <img src="assets/profile.svg" alt="Illustrated portrait of a cheerful dentistry student" />
+          </div>
+          <div class="floating-card card-a">
+            <span data-i18n="hero.cardA.label">最近在學</span>
+            <strong data-i18n="hero.cardA.text">牙醫相關知識與醫學基礎</strong>
+          </div>
+          <div class="floating-card card-b">
+            <span data-i18n="hero.cardB.label">最近心情</span>
+            <strong data-i18n="hero.cardB.text">充滿期待的學習日常</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">關於我</p>
+          <h2 data-i18n="about.title">一位願意用溫柔面對未來的人</h2>
+          <p data-i18n="about.summary">
+            我重視扎實的學習與細緻的觀察，並相信在醫學這條路上，專注、責任感與溫和的態度都很重要。
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel reveal">
+            <h3 data-i18n="about.panelTitle">在學與成長</h3>
+            <p data-i18n="about.panelText">
+              作為台北醫學大學牙醫學系的大一學生，我正在用穩定的節奏建立醫學知識與專業觀念，也學著以認真與耐心面對每一天。
+            </p>
+            <ul class="list-items">
+              <li data-i18n="about.item1">喜歡從基礎學科開始一步一步累積，讓每次學習都更扎實。</li>
+              <li data-i18n="about.item2">很重視細心與專注，因為我知道醫療與照顧別人的工作，需要這些品質。</li>
+              <li data-i18n="about.item3">也重視專業態度與穩定節奏，讓每一天都能有條理地精進。</li>
+            </ul>
+          </article>
+
+          <article class="panel reveal">
+            <h3 data-i18n="about.timelineTitle">我的時間軸</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span>2026</span>
+                <p data-i18n="about.timeline1">正式進入台北醫學大學牙醫學系，展開新的學習旅程。</p>
+              </div>
+              <div class="timeline-item">
+                <span>2025</span>
+                <p data-i18n="about.timeline2">持續培養專注力、耐心與對醫學知識的好奇心。</p>
+              </div>
+              <div class="timeline-item">
+                <span>2024</span>
+                <p data-i18n="about.timeline3">在求學與成長的過程中，學會把每一次挑戰當成進步的踏板。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section highlights" id="highlights">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="highlights.eyebrow">我的小亮點</p>
+          <h2 data-i18n="highlights.title">專業、認真，也希望把每件事都做到更穩妥</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="panel reveal">
+            <h3 data-i18n="highlights.card1.title">學習力</h3>
+            <p data-i18n="highlights.card1.text">喜歡把每一個新知識都學得更扎實，像是為未來打好基礎。</p>
+          </article>
+          <article class="panel reveal">
+            <h3 data-i18n="highlights.card2.title">同理力</h3>
+            <p data-i18n="highlights.card2.text">喜歡以平靜與正向的態度面對人與事，也希望自己能成為讓人安心的人。</p>
+          </article>
+          <article class="panel reveal">
+            <h3 data-i18n="highlights.card3.title">觀察力</h3>
+            <p data-i18n="highlights.card3.text">相信細緻的觀察與穩定的思考，能讓我在學習與照護中更有準備。</p>
+          </article>
+          <article class="panel reveal">
+            <h3 data-i18n="highlights.card4.title">責任感</h3>
+            <p data-i18n="highlights.card4.text">即使遇到難題，也願意一步一步走過，直到把它變成自己的答案。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-grid">
+          <article class="panel reveal">
+            <p class="eyebrow" data-i18n="contact.eyebrow">聯絡我</p>
+            <h2 data-i18n="contact.title">如果你也對學習、醫學與專業成長有興趣，歡迎與翁心芸交流。</h2>
+            <p data-i18n="contact.text">
+              很高興認識對專業與成長有興趣的人，歡迎透過以下方式與我聯繫。
+            </p>
+            <ul class="social-list">
+              <li><a href="https://www.instagram.com/翁心芸" target="_blank" rel="noreferrer">📸 IG：翁心芸</a></li>
+              <li><a href="https://www.facebook.com/翁心芸" target="_blank" rel="noreferrer">📘 FB：翁心芸</a></li>
+              <li><a href="mailto:B202115002@tmu.edu.tw">✉️ B202115002@tmu.edu.tw</a></li>
+            </ul>
+          </article>
+
+          <article class="panel reveal">
+            <h3 data-i18n="contact.moodTitle">此刻的狀態</h3>
+            <p data-i18n="contact.moodText">正在以認真與穩定的步伐迎接牙醫學系的新生活，也希望持續在專業上精進。</p>
+            <div class="chip-row">
+              <span class="chip">Motion</span>
+              <span class="chip">Storytelling</span>
+              <span class="chip">Spatial Design</span>
+              <span class="chip">Web Craft</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <p data-i18n="footer.text">TMU Dentistry · 用專注與堅持走向未來。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
